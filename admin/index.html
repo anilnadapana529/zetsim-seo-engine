@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>ZetSIM Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <button onclick="toggleSidebar()">☰</button> ZetSIM Admin
+</div>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2 class="logo">ZetSIM</h2>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="keywords.html" class="active">Keywords</a>
+        <a href="pages.html">Pages</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+          <h1>Dashboard</h1>
+    <canvas id="statsChart"></canvas>
+    </main>
+  </div>
+</body>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ZetSIM Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo">ZetSIM</div>
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="keywords.html">Keywords</a>
+    <a href="pages.html">Pages</a>
+  </aside>
+
+  <main class="content">
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+      <div class="card"><h3 id="totalKeywords">0</h3><p>Total Keywords</p></div>
+      <div class="card"><h3 id="generatedPages">0</h3><p>Generated Pages</p></div>
+      <div class="card"><h3 id="pendingKeywords">0</h3><p>Pending</p></div>
+    </div>
+
+    <canvas id="statsChart" height="100"></canvas>
+  </main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

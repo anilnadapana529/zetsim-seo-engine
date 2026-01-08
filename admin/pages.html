@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo">ZetSIM</div>
+    <a href="index.html">Dashboard</a>
+    <a href="keywords.html">Keywords</a>
+    <a href="pages.html" class="active">Pages</a>
+  </aside>
+
+  <main class="content">
+    <h1>Generated Pages</h1>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Keyword</th>
+            <th>Slug</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="pagesTable"></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<script src="pages.js"></script>
+</body>
+</html>
